@@ -28,7 +28,7 @@ def input_angka(pesan):
 
 
 def tampilkan_menu():
-    print("\n=== KALKULATOR INTERAKTIF ===")
+    print("\n=== KALKULATOR INTERAKTIF VERSI UTAMA ===")
     print("1. Penjumlahan")
     print("2. Pengurangan")
     print("3. Perkalian")
