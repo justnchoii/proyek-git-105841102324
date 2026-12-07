@@ -6,6 +6,16 @@ def kurang(a, b):
     return a - b
 
 
+def kali(a, b):
+    return a * b
+
+
+def bagi(a, b):
+    if b == 0:
+        return "Error: tidak bisa dibagi nol"
+    return a / b
+
+
 def tampilkan_menu():
     print("\n=== KALKULATOR INTERAKTIF ===")
     print("1. Penjumlahan")
@@ -19,15 +29,20 @@ if __name__ == "__main__":
     tampilkan_menu()
     pilihan = input("Pilih menu: ")
 
-    if pilihan == "1":
+    if pilihan in ["1", "2", "3", "4"]:
         a = float(input("Angka pertama: "))
         b = float(input("Angka kedua: "))
-        print("Hasil:", tambah(a, b))
-    elif pilihan == "2":
-        a = float(input("Angka pertama: "))
-        b = float(input("Angka kedua: "))
-        print("Hasil:", kurang(a, b))
+
+        if pilihan == "1":
+            print("Hasil:", tambah(a, b))
+        elif pilihan == "2":
+            print("Hasil:", kurang(a, b))
+        elif pilihan == "3":
+            print("Hasil:", kali(a, b))
+        elif pilihan == "4":
+            print("Hasil:", bagi(a, b))
+
     elif pilihan == "5":
         print("Terima kasih!")
     else:
-        print("Fitur belum tersedia.")
+        print("Pilihan tidak tersedia.")
