@@ -16,6 +16,14 @@ def bagi(a, b):
     return a / b
 
 
+def input_angka(pesan):
+    while True:
+        try:
+            return float(input(pesan))
+        except ValueError:
+            print("Input harus berupa angka! Coba lagi.")
+
+
 def tampilkan_menu():
     print("\n=== KALKULATOR INTERAKTIF ===")
     print("1. Penjumlahan")
@@ -30,8 +38,8 @@ if __name__ == "__main__":
     pilihan = input("Pilih menu: ")
 
     if pilihan in ["1", "2", "3", "4"]:
-        a = float(input("Angka pertama: "))
-        b = float(input("Angka kedua: "))
+        a = input_angka("Angka pertama: ")
+        b = input_angka("Angka kedua: ")
 
         if pilihan == "1":
             print("Hasil:", tambah(a, b))
