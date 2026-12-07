@@ -1,5 +1,12 @@
 # Changelog
 
-## [Belum dirilis]
+## [1.0.0] - 2026-12-07
 
-- Persiapan awal proyek kalkulator interaktif.
+### Added
+- Menu utama kalkulator interaktif.
+- Fitur penjumlahan dan pengurangan.
+- Fitur perkalian dan pembagian.
+- Validasi input pengguna.
+- Riwayat perhitungan.
+- Dokumentasi proyek.
+- Penyelesaian konflik perubahan menu.
